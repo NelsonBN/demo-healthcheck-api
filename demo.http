@@ -1,0 +1,21 @@
+@host = http://localhost:8080
+
+
+### Status
+GET {{host}}/status
+
+### UPDATE Live
+GET {{host}}/live/false
+
+### UPDATE Ready
+GET {{host}}/ready/false
+
+
+### Health Check - Startup
+GET {{host}}/healthz/startup
+
+### Health Check - Live
+GET {{host}}/healthz/live
+
+### Health Check - Ready
+GET {{host}}/healthz/ready

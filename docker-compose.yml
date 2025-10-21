@@ -1,0 +1,15 @@
+services:
+
+  demo-api:
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+      args:
+        VERSION: 1.0.1
+    image: nelsonbn/demo-healthcheck-api
+    container_name: demo-healthcheck-api
+    restart: always
+    environment:
+      startup: false
+    ports:
+      - 8080:8080
